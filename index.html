@@ -39,7 +39,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 
 header{position:fixed;inset:0 0 auto;z-index:50;height:64px;display:flex;align-items:center;gap:28px;padding:0 24px;transition:background .3s}
 header.sc{background:rgba(7,10,19,.92)}
-.brand{display:flex;align-items:center;gap:10px;font:700 20px var(--head);text-decoration:none}.brand svg{width:36px;flex:none}
+.brand{display:flex;align-items:center;gap:12px;font:500 22px var(--head);text-decoration:none}.brand svg{width:76px;flex:none}
 nav{display:flex;gap:26px;margin-left:auto}nav a{text-decoration:none;font-size:16px;font-weight:500}nav a:hover{color:var(--warm)}
 .call{font-weight:600;text-decoration:none;color:var(--warm)}.call i{display:none;font-style:normal}
 #burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
@@ -112,7 +112,7 @@ footer{padding:30px 0 100px}footer .in{display:flex;justify-content:space-betwee
  .ground ol,.jobs ul{grid-template-columns:1fr 1fr}.contact .in{grid-template-columns:1fr;gap:36px}
 }
 @media(max-width:760px){
- header{padding:0 12px 0 16px;gap:8px}.brand{font-size:18px}.brand svg{width:32px}
+ header{padding:0 12px 0 16px;gap:8px}.brand{font-size:18px;gap:10px}.brand svg{width:62px}
  nav{position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--ink);padding:8px 20px 20px;display:none}nav.show{display:flex}nav a{padding:12px 0;font-size:18px}
  #burger{display:grid;place-items:center}.call{margin-left:auto;border:2px solid var(--warm);border-radius:10px;padding:6px 14px}.call span{display:none}.call i{display:inline}
  .ask div{flex-direction:column}.ask input{flex:none}
@@ -128,7 +128,7 @@ footer{padding:30px 0 100px}footer .in{display:flex;justify-content:space-betwee
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="lg" x2="1" y2="1"><stop stop-color="#2456E6"/><stop offset="1" stop-color="#06B6D4"/></linearGradient><linearGradient id="cone" x2="0" y2="1"><stop stop-color="#ffe9b8" stop-opacity=".5"/><stop offset="1" stop-color="#ffe9b8" stop-opacity="0"/></linearGradient><symbol id="pp" viewBox="0 0 60 120"><circle cx="30" cy="18" r="16" fill="currentColor"/><path d="M4 120V66q0-26 26-26t26 26v54z" fill="currentColor"/></symbol></defs></svg>
 
 <header id="top">
-  <a class="brand" href="#top"><svg viewBox="0 0 96 96" aria-hidden="true"><path d="M48 6 84 27V69L48 90 12 69V27Z" fill="url(#lg)"/><g fill="#fff"><rect x="28" y="52" width="8" height="14" rx="4"/><rect x="39" y="44" width="8" height="22" rx="4"/><rect x="50" y="36" width="8" height="30" rx="4"/><rect x="61" y="28" width="8" height="38" rx="4"/></g></svg><span>SNS Technology</span></a>
+  <a class="brand" href="#top"><svg viewBox="-102 -127 604 254" role="img" aria-label="SNS"><g fill="none" stroke-width="50" stroke-linecap="round"><path stroke="#fff" d="M-70 100H25a50 50 0 0 0 0 -100H-25a50 50 0 0 1 0 -100H70M330 100H425a50 50 0 0 0 0 -100H375a50 50 0 0 1 0 -100H470M140 100V-100M260 100V-100"/><path stroke="#5b8cff" d="M140 -100L260 100"/></g></svg><span>Technology</span></a>
   <nav id="nav"><a href="#fr">Services</a><a href="#how">How we work</a><a href="#work">Work</a><a href="#contact">Contact</a></nav>
   <a class="call" href="tel:+12017729641" aria-label="Call SNS Technology at 201-772-9641"><span>201-772-9641</span><i>Call</i></a>
   <button id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
@@ -293,7 +293,7 @@ footer{padding:30px 0 100px}footer .in{display:flex;justify-content:space-betwee
 </section>
 </main>
 
-<footer><div class="in"><span class="brand"><svg viewBox="0 0 96 96" aria-hidden="true"><path d="M48 6 84 27V69L48 90 12 69V27Z" fill="url(#lg)"/><g fill="#fff"><rect x="28" y="52" width="8" height="14" rx="4"/><rect x="39" y="44" width="8" height="22" rx="4"/><rect x="50" y="36" width="8" height="30" rx="4"/><rect x="61" y="28" width="8" height="38" rx="4"/></g></svg><span>SNS Technology</span></span><span>© <span id="yr">2026</span> SNS Technology LLC</span></div></footer>
+<footer><div class="in"><span class="brand"><svg viewBox="-102 -127 604 254" role="img" aria-label="SNS"><g fill="none" stroke-width="50" stroke-linecap="round"><path stroke="#fff" d="M-70 100H25a50 50 0 0 0 0 -100H-25a50 50 0 0 1 0 -100H70M330 100H425a50 50 0 0 0 0 -100H375a50 50 0 0 1 0 -100H470M140 100V-100M260 100V-100"/><path stroke="#5b8cff" d="M140 -100L260 100"/></g></svg><span>Technology</span></span><span>© <span id="yr">2026</span> SNS Technology LLC</span></div></footer>
 
 <button id="fab" class="btn"><span class="nv"></span>Ask Nova</button>
 <div id="chat" role="dialog" aria-label="Chat with Nova" inert>
